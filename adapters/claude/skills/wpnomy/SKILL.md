@@ -49,7 +49,7 @@ Ask in one message and wait. Skip anything already answered.
 
 1. **Builder: Bricks, Elementor V4, Oxygen 6, Builderius, or an edit to an existing Elementor V3 page?** New work is never V3. Confirm against the connector rather than the request: an active Bricks theme means Bricks; `BREAKDANCE_MODE === 'oxygen'` means Oxygen 6; active Builderius means Builderius. For Elementor, if unsure, ask them to check Elementor > Editor > Settings > Atomic Editor.
 2. **Page type: static, or dynamic (ACF or Meta Box)?**
-3. **Existing design?** If yes, ask for the mockup or screenshot. If no, ask concisely for required sections, components, layout and direction.
+3. **Existing design?** If yes, ask for the mockup or screenshot. If no, ask concisely for required sections, components, layout and direction, and ask about mockup options in the same message (`references/house-rules.md` section 2).
 4. **Build method: generate a file for manual import (Elementor JSON, or Bricks clipboard JSON or transfer package), or build directly on a named site through Novamira MCP?**
 
 **Version lock.** When the user supplies an Elementor JSON and asks for changes, keep its version. V3 stays V3, V4 stays V4. Change only on an explicit instruction. A site never changes builder inside a build.
