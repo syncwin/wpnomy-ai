@@ -11,6 +11,7 @@ Format: date · idea · source
 ## Accepted
 
 ## Done
+- 2026-12-23 · Atomic design rule for UI building and reuse · owner · done 0.4.2
 - 2026-12-23 · Ask about mockup options before UI work · owner · done 0.4.1
 - 2026-12-22 · Field rules: verification before "works", live editor safety, FluentSnippets saving, role and admin-menu work, safe diagnosis, Bricks id repair, ThinkRank llms.txt · maintainer · done 2026-12-22 (0.4.0)
 - 2026-11-14 · New skill idea (wpnomy-woo-shipping or a Woo ops skill): a WooCommerce go-live check that reads product weight unit vs values (e.g. `0.6` in a `g` store), missing dims, zone methods, and runs an in-request cart test (`wc_load_cart()` + `WC()->customer->set_shipping_location()` + `calculate_shipping()`) with an `http_response` filter to capture the carrier API reply · client store (Woo, India), Shiprocket · done 2026-11-21 (0.3.0)

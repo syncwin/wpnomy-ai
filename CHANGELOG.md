@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2: Atomic design
+
+**Changed**
+- House rules section 4: the atomic design rule, in Atomic Framework and Atomic Wireframe terms; styling-and-code points to it.
+
 ## 0.4.1: Mockup options
 
 **Changed**

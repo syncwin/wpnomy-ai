@@ -40,6 +40,7 @@ If the site and the docs disagree, the site wins; record the version. If the own
 
 These apply to block and page content (not to the plugin's own admin screens).
 
+- **Atomic design.** Build UI by atomic design: tokens, atoms, molecules, organisms, templates, pages. A part uses only lower levels. Before a new part, search the inventory: reuse it, else add a variant, else build it at the lowest level that fits. When a second project needs a part, move it to the shared library instead of copying it. In Atomic Framework and Atomic Wireframe terms: tokens are the framework's variables (its atom and molecule variable layers), a `btn` is an atom, and Atomic Wireframe library sections (`atomic-wireframe/get-block`) are organisms. In the builder, reuse means global variables, classes and components first.
 - **Variables only.** Every value is a design-system variable: `var(--token)`, sub-steps as `calc(var(--token) * n)`. Allowed literals: `0`, `1px`, `%`, unitless ratios, keywords. When the site uses the Atomic Framework (from Atomic Wireframe), its variable names are the source; otherwise use the site's own framework (Automatic.css, Core Framework, the builder's variables).
 - **BEM classes only.** `block`, `block__element`, `block--modifier`. Element and modifier names say what they are (role, then a token or keyword: `card__text-spaced`, `split__box-first`), never a counter (`-2`). Atomic Framework blocks use the `awf-` prefix.
 - **No inline styles, no `!important`, no bare tag selectors** (scope one with `:where()` or give the element a class).
