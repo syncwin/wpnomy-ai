@@ -20,7 +20,7 @@ Name the type first; it decides what changes and what is checked.
 
 ## 2. Fixed order (never skip or reorder)
 
-1. **Plan.** A short checklist with context and examples goes to the owner; nothing starts until they approve. Approved plans run without asking again.
+1. **Plan.** A short checklist with context and examples goes to the owner; nothing starts until they approve. Approved plans run without asking again. For a new page, template or component, or any change that alters look or layout (not a fix that restores an approved look), the question round before the plan also asks whether the owner wants mockup options first; a mockup or screenshot they supplied already answers it. After a yes, make 2 to 3 options in Claude's design tool or as images and build only the chosen one. Build nothing before the answer and, after a yes, the choice.
 2. **Snapshot.** Before any write to a live site, save what will change (the plugin's own revisions or an export) so it can be undone.
 3. **Build** through the plugin's own save functions or UI, never raw database writes, so revisions, caches and validation stay in step.
 4. **Check the live front end**, not the editor or the saved data. A write that saves fine can still render wrong.

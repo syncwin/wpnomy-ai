@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1: Mockup options
+
+**Changed**
+- Before new or visibly changed UI, the owner is asked whether to see mockup options first (house rules section 2, router Step 1).
+
 ## 0.4.0: Enforcement and field rules
 
 **Added**
