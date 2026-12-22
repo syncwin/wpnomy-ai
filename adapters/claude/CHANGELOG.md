@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0: Enforcement and field rules
+
+**Added**
+- House rules: role and admin-menu work, safe diagnosis, live code editor safety, a 360px and real-click check before any "works" verdict, and an inventory comparison before work.
+- Bricks: duplicate-class import rejection and a repair step for element ids that are not 6 characters. ThinkRank: where llms.txt text is saved.
+
+**Changed**
+- FluentSnippets rules: save only through the editor or REST save route, with tag, trim, lint and logged-out checks. The GST snippet note now points there.
+- Bricks, Oxygen, Builderius and Meta Box point to the house rules for native first and official docs; Builderius shortcode placement is stated.
+
 ## 0.3.1: Brand-agnostic data rule
 
 **Changed**

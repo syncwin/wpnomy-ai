@@ -4,6 +4,7 @@ Checked on Bricks 2.4.5. Re-test on other versions before relying on a workaroun
 
 ## Contents
 - Abilities that fail
+- Element ids that are not 6 characters
 - Running PHP as user 0
 
 ## Abilities that fail
@@ -13,6 +14,15 @@ Checked on Bricks 2.4.5. Re-test on other versions before relying on a workaroun
 - **`bricks/create-template`** rejects the svg signature, `user_id` and `time` keys. Strip them, create, then re-sign (see `templates-and-components.md`).
 
 - Quoted `font-family: inherit` and the import limits are in `elements-and-pages.md`.
+
+## Element ids that are not 6 characters
+
+Seen on a site, not in official docs: `bricks/update-element` refuses to write to a template holding an element id that is not exactly 6 characters. Repair, with a yes:
+
+1. Back up the content.
+2. Give each bad id a new unique 6-character id.
+3. Update `parent`, `children` and CSS references to it.
+4. Verify on the front end.
 
 ## Running PHP as user 0
 

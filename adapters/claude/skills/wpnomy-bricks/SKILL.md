@@ -10,6 +10,8 @@ Reached from `wpnomy`, which owns intake, design standards, handover and the scr
 
 Built for Bricks 2.4 with its Abilities API, called through Novamira's `mcp-adapter-execute-ability` with slash names (`bricks/get-design-context`). Many enabled abilities are dispatcher-only and never appear as direct tools: a missing tool is not a disabled ability; check `bricks/list-ability-status` with `abilityNames`. Runtime reads beat every example in these files: when a live schema or readback disagrees with a rule here, follow the site and log the difference.
 
+**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; section 8 holds native first and official docs).
+
 ## Precedence
 
 1. **This plugin** decides conventions, naming, design and safety.

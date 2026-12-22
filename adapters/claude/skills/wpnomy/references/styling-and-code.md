@@ -70,7 +70,8 @@ DRY is enforced by promotion, not by hoping:
 - Load only where needed: FluentSnippets' location and condition settings scope CSS and JS to the pages, post types or templates that use them. Site-wide only when every page needs it.
 - CSS reads tokens only and stays flat and low-specificity (one class deep where possible); JS is vanilla, deferred, and scoped to a `js-` class.
 - PHP snippets follow WordPress coding and security standards and are tested on staging before live: sanitize input on the way in, escape on the way out (`esc_html`, `esc_attr`, `esc_url`, `wp_kses_post`), `current_user_can()` before any privileged action, a nonce (`wp_nonce_field` / `check_admin_referer` / `check_ajax_referer`) on every state-changing form or AJAX call, a `permission_callback` on every REST route, `$wpdb->prepare()` for any query with input, no `eval`, `unserialize` of input or remote includes, and no secrets in the snippet.
-- Back up the snippet before changing it on a live site; one snippet change at a time, verified on the front end.
+- **Saving.** Save only through the plugin's own editor or its REST save route, never its snippet model directly (a direct model call has printed code as text site-wide). REST authoring is off by default: check it is on first. Lint first. Send no opening or closing PHP tag, `ltrim()` the code and read back the first bytes of the saved snippet. `findByFileName()` is an instance method.
+- Back up the snippet before changing it on a live site; one snippet change at a time, then check several page types logged out.
 
 ## CSS standards
 

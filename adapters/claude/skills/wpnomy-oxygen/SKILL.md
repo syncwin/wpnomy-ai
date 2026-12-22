@@ -8,7 +8,7 @@ license: MIT
 
 Checked on Oxygen 6.2.1 with Breakdance Elements for Oxygen 1.1.0 and Breakdance Forms for Oxygen 1.1.0. On another version, re-check each step on the site first.
 
-**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; it holds the order, the black box policy and the checklist). Site access through Novamira (or another way to run PHP and open the builder). Without site access, deliver the plan and exact output marked unverified.
+**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; it holds the order, native first and official docs, the black box policy and the checklist). Site access through Novamira (or another way to run PHP and open the builder). Without site access, deliver the plan and exact output marked unverified.
 
 ## 1. Confirm the stack
 

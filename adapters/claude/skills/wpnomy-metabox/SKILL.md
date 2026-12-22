@@ -8,7 +8,7 @@ license: MIT
 
 Checked on Meta Box AIO 3.13.1 (Meta Box core 5.15.3) with Bricks 2.4.4. On another version, re-check each step on the site first.
 
-**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; work type "Data model"). Site access to check versions and the edit screens. Layout work goes to the builder's expert skill.
+**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; work type "Data model"; native first and official docs are in section 8). Site access to check versions and the edit screens. Layout work goes to the builder's expert skill.
 
 ## 1. Confirm the stack
 
