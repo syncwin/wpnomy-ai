@@ -35,4 +35,5 @@ Apply the settings per entity through the matrix route (`rest-config.md`), not b
 - Before submitting a sitemap, scan it for demo or placeholder entries (slugs such as `demo-*` or `product-*`) and report them.
 - The sitemap, schema and sitemap generate routes return 403 from PHP unless the REST nonce header is sent (`rest-config.md`). Without it, use the UI.
 - `llms-txt/generate` needs `user_input` with `website_description`, `key_features`, `target_audience`, `business_type` and `technical_stack`. Ask the owner for these; never invent them.
+- The llms.txt text lives in the plugin settings (`website_description`, `custom_sections`); save it through `LLMs_Txt_Manager::save_settings()`.
 - Auto delivery or disabling llms.txt can delete a physical `llms.txt` file. Copy it first.

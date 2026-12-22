@@ -80,6 +80,7 @@ Later wins at equal specificity: global variables, theme styles, utility classes
 |---|---|
 | Responsive rules go into class CSS media queries, not native breakpoint keys | Move the values to native breakpoint keys on the class after the import |
 | `summary` and `select` become `div` | Set `tag: "custom"` with `customTag` back to `summary`, or use the native form element for a select |
+| Duplicate classes are rejected (seen on a site, not in official docs) | Remove the duplicate from the payload and reuse the existing class |
 | Inline `svg` is rejected | Export each SVG to an image file, upload it, use an `image` element |
 | A top-level `main` is rejected | Unwrap it: import the children, keep `main` in the template |
 | Bare element selectors (`body`, `h2`, `a`) are dropped | Put them in a scoped reset snippet or in the theme style |

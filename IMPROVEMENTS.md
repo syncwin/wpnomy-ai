@@ -11,6 +11,7 @@ Format: date · idea · source
 ## Accepted
 
 ## Done
+- 2026-12-22 · Field rules: verification before "works", live editor safety, FluentSnippets saving, role and admin-menu work, safe diagnosis, Bricks id repair, ThinkRank llms.txt · maintainer · done 2026-12-22 (0.4.0)
 - 2026-11-14 · New skill idea (wpnomy-woo-shipping or a Woo ops skill): a WooCommerce go-live check that reads product weight unit vs values (e.g. `0.6` in a `g` store), missing dims, zone methods, and runs an in-request cart test (`wc_load_cart()` + `WC()->customer->set_shipping_location()` + `calculate_shipping()`) with an `http_response` filter to capture the carrier API reply · client store (Woo, India), Shiprocket · done 2026-11-21 (0.3.0)
 - 2026-11-14 · Shiprocket plugin: rates need the merchant link (the "Signup Shiprocket.in & Get API Keys" button fills `integration_id`), Realtime on, AND a KYC-verified account with pickup address and wallet; until then the API says "pincode not serviceable". The ₹ fallback rate only shows when the zone has no other Woo method · client store (Woo, India) · done 2026-11-21 (0.3.0)
 - 2026-11-14 · Pattern: "local pickup + national courier" = a postcode zone (`700*`) ordered above the country zone, with pickup + courier; the country zone gets courier only · client store (Woo, India) · done 2026-11-21 (0.3.0)

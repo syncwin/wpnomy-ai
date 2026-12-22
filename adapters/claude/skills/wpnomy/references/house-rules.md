@@ -4,7 +4,7 @@ Read this before any build, push or review. Each expert skill adds only what is 
 
 ## Contents
 
-1. Work types · 2. Fixed order · 3. Precedence · 4. Design system rules · 5. Black box policy and styling · 6. Missing or partial · 7. Hand-over checklist
+1. Work types · 2. Fixed order · 3. Precedence · 4. Design system rules · 5. Black box policy and styling · 6. Missing or partial · 7. Hand-over checklist · 8. Cross-cutting rules · 9. Role and admin-menu work
 
 ## 1. Work types
 
@@ -74,8 +74,20 @@ Use the router's "Before handing back" list. Report each line PASS, FAIL or NOT 
 - **Claude in Chrome profiles.** It only sees its own tab group in the connected profile. To use a signed-in profile, launch Chrome with `--profile-directory="Profile N"` (map the account to a profile through `Local State`, `profile.info_cache`), then `select_browser`.
 - **`alert()` dialogs.** A JavaScript `alert()` blocks the Chrome extension and screenshots time out. Ask the owner to click OK, or avoid flows that alert.
 - **File uploads.** Use Novamira `create-upload-link`, then `curl -X PUT --data-binary @file`. No base64 in chat and no wp-admin login. To replace media in place, back up the originals, then `copy()` and `wp_generate_attachment_metadata()`.
-- **Learn the stack, tune the tools.** Before any build, read the site's theme, builder, frameworks, snippets and active plugins, and set the site-management tool's settings to match.
+- **Learn the stack, tune the tools.** Before any build, read the site's theme, builder, frameworks, snippets and active plugins, and set the site-management tool's settings to match. Compare the plugin, page and settings inventory with the last recorded one (scratchpad) and report changes made by others.
 - **Breakpoint strategy.** Read it from the site (base breakpoint, desktop-first or mobile-first); never assume mobile-first.
-- **Finish a page build with a browser vision review.** Compare the rendered page with the design source section by section at desktop and phone widths, plus section heights. A save or render readback is not enough.
+- **Finish a page build with a browser vision review.** Compare the rendered page with the design source section by section at desktop and phone widths, plus section heights. A save or render readback is not enough. Also check at 360px, write a numbered flow list for each control and run it with real clicks; never report "works" without these.
+- **Live code editors.** Never send a synthetic paste or typing into a live code editor. Test the clean URL, with no cache-buster. Check that undo works before closing.
+- **Diagnosis.** Never write to real posts to diagnose. `update_post_meta()` on a revision ID writes to the parent post; use `update_metadata( 'post', $revision_id, ... )` when the revision is meant. Never call `do_action( 'init' )` by hand in `execute-php`.
 - **Figures come from the data source.** Any figure the site's data shortcode or dynamic tag prints goes through it, never typed by hand. If a widget cannot run it, mark the figure hand-written in the scratchpad.
 - **Loopback checks.** `wp_remote_get( home_url() )` with a custom User-Agent can return an empty body; use the default User-Agent.
+
+## 9. Role and admin-menu work
+
+1. **List users first** with login, display name and role; display names can match.
+2. **Order of tools:** the admin theme's or plugin's own per-role setting, then the builder's own capability for its screens, a snippet last. Pair every hidden menu with a capability trim, because hiding does not block the URL.
+3. **Back up** the role capabilities to a non-autoloaded option before changing them.
+4. **WooCommerce staff roles.** wp-admin access needs one of `edit_posts`, `manage_woocommerce` or `view_admin_dashboard`, so never remove `edit_posts` unless `view_admin_dashboard` is added (or the role keeps `manage_woocommerce`). Analytics pages default to `view_woocommerce_reports`. Product categories and tags use `manage_product_terms` and `edit_product_terms`. Keep `read_shop_coupon` so orders show coupons (unverified: the core order-items view does not check it).
+5. **Verify** with `user_can()` on a real user of the role.
+6. **Deny-list admin themes** (show everything not listed): after each plugin install, check for new menus shown to restricted roles.
+7. **Simulated menus.** A role menu built in `execute-php` is unreliable: use the theme's "View as role" or a logged-in check, and label any simulated list "unverified".

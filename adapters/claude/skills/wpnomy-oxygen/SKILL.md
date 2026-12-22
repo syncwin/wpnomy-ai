@@ -8,7 +8,7 @@ license: MIT
 
 Checked on Oxygen 6.2.1 with Breakdance Elements for Oxygen 1.1.0 and Breakdance Forms for Oxygen 1.1.0. On another version, re-check each step on the site first.
 
-**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; it holds the order, the black box policy and the checklist). Site access through Novamira (or another way to run PHP and open the builder). Without site access, deliver the plan and exact output marked unverified.
+**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; it holds the order, native first and official docs, the black box policy and the checklist). Site access through Novamira (or another way to run PHP and open the builder). Without site access, deliver the plan and exact output marked unverified.
 
 ## 1. Confirm the stack
 
@@ -42,7 +42,7 @@ Oxygen's own elements are `OxygenElements\*`:
 
 Classes and attributes go in `settings.advanced.classes` and `settings.advanced.attributes`.
 
-**Never:** the `EssentialElements\*` composites from Breakdance Elements for Oxygen (icon box, pricing table, testimonials, counters, sliders, social icons, logo list, and so on), `Shortcode`, `ContainerShortcode` and `WpWidget` holding layout. The site already hides the Breakdance duplicates of the primitives (`EssentialElements\Section`, `Div`, `Heading`, `Text`, `TextLink`, `WrapperLink`, `Icon`, `RichText`, `CodeBlock`, `Image2`) through the `oxygen_builder_hidden_elements` option; keep them hidden.
+**Never:** the `EssentialElements\*` composites from Breakdance Elements for Oxygen (icon box, pricing table, testimonials, counters, sliders, social icons, logo list, and so on), `Shortcode`, `ContainerShortcode` and `WpWidget` holding layout. The site already hides the Breakdance duplicates of the primitives (`EssentialElements\Section`, `Div`, `Heading`, `Text`, `TextLink`, `WrapperLink`, `Icon`, `RichText`, `CodeBlock`, `Image2`) through the `oxygen_builder_hidden_elements` option; keep them hidden. A data shortcode with no dynamic-data field goes in the `Shortcode` element; check the front end after saving.
 
 ## 3. Design system
 

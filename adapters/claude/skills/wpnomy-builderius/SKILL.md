@@ -8,7 +8,7 @@ license: MIT
 
 Checked on Builderius 1.4-beta with Builderius PRO 1.4-beta. On another version, re-check each step on the site first.
 
-**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first). Site access through Novamira (or another way to run PHP). Pasting into the Builderius editor needs the owner's sign-in, so the owner does that step.
+**Needs:** `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy/references/house-rules.md` (read it first; native first and official docs are in section 8). Site access through Novamira (or another way to run PHP). Pasting into the Builderius editor needs the owner's sign-in, so the owner does that step.
 
 ## 1. How Builderius stores things
 
@@ -65,7 +65,7 @@ Global components support nesting, conditional display and custom properties. Bu
 
 ## 8. Check
 
-Shortcodes: check on the front end after saving that they run (unverified for Builderius).
+A data shortcode goes in the builder's own shortcode element, then check on the front end that it runs (unverified for Builderius).
 
 1. Read the settings back and confirm the new commit holds your change.
 2. After the owner publishes, load the front end at the base and at every breakpoint.
