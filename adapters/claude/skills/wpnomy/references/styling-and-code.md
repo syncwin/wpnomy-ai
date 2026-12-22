@@ -12,7 +12,7 @@ Design lives in tokens and classes; placement can live on an instance. Typograph
 
 ## Reuse first
 
-Before styling anything, look in this order and stop at the first hit:
+The atomic design rule is in `house-rules.md` section 4. Before styling anything, look in this order and stop at the first hit:
 
 1. An existing **component** that already is this structure: place an instance, set its properties.
 2. An existing **class or modifier** that already is this look: apply it.
