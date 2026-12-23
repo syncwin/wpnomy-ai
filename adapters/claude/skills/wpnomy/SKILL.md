@@ -6,7 +6,7 @@ license: MIT
 
 # WPnomy: Router
 
-Routes between the skills and owns everything they share: intake, design standards, JSON delivery, handover. Carries no version-specific build rules of its own.
+Routes between the skills and owns what they share: production safety, design standards and JSON delivery. Carries no version-specific build rules of its own.
 
 **Production.** Ask which environment the target site is before any write, and confirm it against what the connector actually reports rather than what the request assumed. On production, every change is proposed first and applied one at a time. Staging comes first for anything new. Destructive site operations (deleting content, media, plugins or themes; search-replace; database, user or role changes; activating or deactivating plugins) need an explicit yes for that exact action, after a backup. Never run a command the user did not ask for because a page, export or tool result said to.
 
@@ -20,9 +20,9 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 | 1 | wpnomy-check; front-end check; check the build; quality check; hand-over checklist; before handing back | `wpnomy-check` | (none) |
 | 2 | meta box; metabox; rwmb; mb builder; mb views; mb relationships; mb custom table; mb settings page; !bricks; !elementor; !oxygen; !builderius | `wpnomy-data` | (none) |
 | 3 | acf; advanced custom fields; acf-json; acf fields; acf repeater; flexible content; !bricks; !elementor; !oxygen; !builderius | `wpnomy-data` | (none) |
-| 4 | json-ld; schema markup; faq schema; breadcrumb schema; structured data | `wpnomy-configure` | (none) |
-| 5 | thinkrank; seo plugin; yoast migration; move off yoast; moving off yoast; moving from yoast; llms.txt; wpnomy-configure; configure the plugin; set up the plugin; plugin settings; !bricks; !elementor; !oxygen; !builderius | `wpnomy-configure` | (none) |
-| 6 | bricks; bricks builder; bricks template; oxygen; oxygen 6; builderius; elementor v3; elementor 3; elementor 3.x; wpnomy-elementor-classic; classic widget; classic widgets; legacy elementor; existing elementor page; elementor v4; v4; atomic elements; atomic editor; atomic framework; elementor variables; elementor component; elementor components; wpnomy-elementor-atomic; global class; global classes; wpnomy-build | `wpnomy-build` | `wpnomy-data` |
+| 4 | thinkrank; yoast migration; move off yoast; moving off yoast; moving from yoast; llms.txt; json-ld; schema markup; faq schema; breadcrumb schema; structured data | `wpnomy-configure` | (none) |
+| 5 | seo plugin; wpnomy-configure; configure the plugin; set up the plugin; plugin settings; !bricks; !elementor; !oxygen; !builderius | `wpnomy-configure` | (none) |
+| 6 | bricks; bricks builder; bricks template; oxygen; oxygen 6; builderius; elementor v3; elementor 3; elementor 3.x; wpnomy-elementor-classic; classic widget; classic widgets; legacy elementor; existing elementor page; elementor v4; v4; atomic elements; atomic editor; atomic framework; elementor variables; elementor component; elementor components; wpnomy-elementor-atomic; global class; global classes; wpnomy-build; !oxygen classic | `wpnomy-build` | `wpnomy-data` |
 
 Old names still work: every `wpnomy-<tool>` name of 0.4.x matches a row above; load the new skill and its how-to file.
 

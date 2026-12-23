@@ -86,7 +86,7 @@ Oxygen reads ACF, Meta Box and Toolset fields natively (`AcfField`, `MetaboxFiel
 
 1. Open the Oxygen builder once after any push: **Oxygen Doctor** reports data it rejects.
 2. Load the front end at the base and at every breakpoint; compare with the plan.
-3. Run the router's hand-over checklist (house rules §7).
+3. Run the hand-over checklist in `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy-check/SKILL.md` (house rules §7).
 
 Next: report to the owner, then the router's scratchpad.
 

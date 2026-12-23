@@ -115,7 +115,7 @@ State the reason in one line. Moving data between them is a migration (house rul
 1. Open the edit screen for each post type, term or settings page: the fields appear, save and reload.
 2. Load a front-end page that shows each field.
 3. For custom tables, confirm the rows were written (`SELECT` by ID).
-4. Run the router's hand-over checklist (house rules §7).
+4. Run the hand-over checklist in `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy-check/SKILL.md` (house rules §7).
 
 Next: hand layout to the builder's how-to file, or report to the owner and finish with the router's scratchpad.
 

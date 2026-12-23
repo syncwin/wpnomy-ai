@@ -129,7 +129,7 @@ Reported, not fixed.
 
 ## Verification
 
-Mirrors the router's handover checklist.
+Mirrors the hand-over checklist in `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy-check/SKILL.md`.
 
 | Check | Result |
 |---|---|

@@ -4,7 +4,7 @@
 
 **Use when** building or editing Bricks Builder pages, templates, components, forms and design systems under the house black box policy, and map the Atomic Framework from the Atomic Wireframe plugin into Bricks global variables, theme styles, breakpoints and BEM global classes. Use when the target site runs the Bricks theme, when the user says Bricks, Bricks template, global class, Bricks component, query loop, query filter, Bricks form, nav nested, mega menu, Bricks dynamic data or conditions, when Atomic Wireframe tokens or blocks need to reach Bricks, or when wpnomy routes here after the builder question. Covers the ability call order through Novamira, the writes that save fine and render wrong, ACF binding, media for migrations, and front-end verification. Do NOT use for Elementor work.
 
-Reached from `wpnomy`, which owns intake, design standards, handover and the scratchpad. This file carries the Bricks build rules. Fill the scratchpad's **Bricks canon** block, not the Elementor one.
+Reached from `wpnomy`, which owns design standards and the scratchpad; `wpnomy-plan` holds intake and `wpnomy-check` the final checks. This file carries the Bricks build rules. Fill the scratchpad's **Bricks canon** block, not the Elementor one.
 
 Built for Bricks 2.4 with its Abilities API, called through Novamira's `mcp-adapter-execute-ability` with slash names (`bricks/get-design-context`). Many enabled abilities are dispatcher-only and never appear as direct tools: a missing tool is not a disabled ability; check `bricks/list-ability-status` with `abilityNames`. Runtime reads beat every example in these files: when a live schema or readback disagrees with a rule here, follow the site and log the difference.
 

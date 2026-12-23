@@ -37,6 +37,8 @@
     {"prompt": "use wpnomy-builderius for this job", "expected": "wpnomy-build", "file": "references/builderius.md"},
     {"prompt": "use wpnomy-acf for this job", "expected": "wpnomy-data", "file": "references/acf.md"},
     {"prompt": "use wpnomy-metabox for this job", "expected": "wpnomy-data", "file": "references/metabox.md"},
-    {"prompt": "use wpnomy-thinkrank for this job", "expected": "wpnomy-configure", "file": "references/thinkrank.md"}
+    {"prompt": "use wpnomy-thinkrank for this job", "expected": "wpnomy-configure", "file": "references/thinkrank.md"},
+    {"prompt": "Oxygen Classic template edit", "expected": "ask"},
+    {"prompt": "set up ThinkRank on our Bricks site", "expected": "wpnomy-configure", "file": "references/thinkrank.md"}
   ]
 }

@@ -59,7 +59,7 @@ The black box policy is `black-box-policy.md` (what to use, what never to use, t
 
 ## 7. Hand-over checklist
 
-Use the router's "Before handing back" list. Report each line PASS, FAIL or NOT RUN; a check that did not run is never PASS.
+Use the "Before handing back" list in `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy-check/SKILL.md`. Report each line PASS, FAIL or NOT RUN; a check that did not run is never PASS.
 
 ## 8. Cross-cutting rules (every skill)
 

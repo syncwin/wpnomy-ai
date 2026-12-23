@@ -65,7 +65,7 @@ A data shortcode goes in the builder's own shortcode element, then check on the 
 
 1. Read the settings back and confirm the new commit holds your change.
 2. After the owner publishes, load the front end at the base and at every breakpoint.
-3. Run the router's hand-over checklist (house rules §7).
+3. Run the hand-over checklist in `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy-check/SKILL.md` (house rules §7).
 
 Next: report to the owner, then the router's scratchpad.
 

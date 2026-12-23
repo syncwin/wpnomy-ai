@@ -2,7 +2,7 @@
 
 **Use when** maintaining or editing existing Elementor V3 pages and theme builder parts: flexbox and grid containers, classic widgets, Global Colors and Global Fonts. Maintain-only: new pages are built in V4 or Bricks. Use when an existing Elementor 3.x page, part or export needs a change, when the user says V3, classic, containers or widgets about existing work, or when wpnomy routes here after the version question. Covers container structure, semantic HTML tags, responsive control keys, the control traps that fail silently, and the classless globals-only styling doctrine V3 requires. Do NOT use for Atomic Elements, Global Classes, Variables or Components, which are wpnomy-build/references/elementor-v4.md.
 
-V3 rules only; shared intake and handover live in the `wpnomy` router.
+V3 rules only; shared intake lives in `wpnomy-plan` and the final checks in `wpnomy-check`.
 
 **Maintain-only.** V3 is kept for editing pages and parts that already exist in V3. No new V3 page, template or part is started; new work goes to `wpnomy-build/references/elementor-v4.md` or `wpnomy-build/references/bricks.md`, and a request for a new V3 build is answered with that routing. Never convert or partly migrate an existing V3 page unless asked.
 
