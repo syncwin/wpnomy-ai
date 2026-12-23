@@ -1,8 +1,8 @@
 {
   "name": "wpnomy",
   "displayName": "WPnomy",
-  "version": "0.4.2",
-  "description": "Build WordPress sites the right way from the start: one expert skill per plugin (Bricks, Elementor V4 and V3, Oxygen 6, Builderius, ACF, Meta Box, ThinkRank SEO) under one house black box policy, with Atomic Framework variables, BEM classes, native elements and front-end checks.",
+  "version": "0.5.0",
+  "description": "Build WordPress sites the right way from the start: plan, build, data, configure and check skills (Bricks, Elementor V4 and V3, Oxygen 6, Builderius, ACF, Meta Box, ThinkRank SEO) under one house black box policy, with Atomic Framework variables, BEM classes, native elements and front-end checks.",
   "author": {
     "name": "@wasimness",
     "company": "SyncWin",
@@ -28,7 +28,7 @@
   ],
   "metadata": {
     "displayName": "WPnomy",
-    "version": "0.4.2",
+    "version": "0.5.0",
     "releaseStage": "beta",
     "author": "@wasimness",
     "company": "SyncWin",

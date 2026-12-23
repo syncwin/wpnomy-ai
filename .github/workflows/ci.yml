@@ -17,7 +17,7 @@ concurrency:
 env:
   PYTHONDONTWRITEBYTECODE: "1"
   # Checker scripts (validator, secret scan, router check) live in the public aiaddon repo; pinned to a full commit SHA.
-  TOOLS_REF: 4364a0e0d80f08ae4b503c1a84818725e285122c
+  TOOLS_REF: 113d86708939b5eac993cea9058e46f243aeafac
 
 jobs:
   checks:

@@ -1,6 +1,6 @@
-# House rules (every wpnomy expert skill)
+# House rules (every wpnomy skill)
 
-Read this before any build, push or review. Each expert skill adds only what is specific to its plugin.
+Read this before any build, push or review. Each how-to file adds only what is specific to its plugin.
 
 ## Contents
 
@@ -52,7 +52,7 @@ The black box policy is `black-box-policy.md` (what to use, what never to use, t
 
 ## 6. Missing or partial
 
-- **Add-on missing** (for example a forms add-on): use the documented fallback in the expert skill and say so in the report; never install a plugin without the owner's approval.
+- **Add-on missing** (for example a forms add-on): use the documented fallback in the how-to file and say so in the report; never install a plugin without the owner's approval.
 - **Feature only partly available** (for example site-wide only): use it only if it changes nothing beyond the work at hand; otherwise use the fallback and say why.
 - **Version differs from the one the skill was checked on:** re-check the step on the site before writing, and note the new version in the report.
 - **No site access:** produce the plan and the exact output (HTML, classes, variables, data), marked unverified.
@@ -61,7 +61,7 @@ The black box policy is `black-box-policy.md` (what to use, what never to use, t
 
 Use the router's "Before handing back" list. Report each line PASS, FAIL or NOT RUN; a check that did not run is never PASS.
 
-## 8. Cross-cutting rules (every expert)
+## 8. Cross-cutting rules (every skill)
 
 - **Native first.** Use the plugin's own features first and check its official docs; write custom code only when nothing native exists.
 - **Scratchpad after each task.** Close with a tight structured scratchpad (headings, lists, tables; nothing repeated) of what was done.
@@ -86,9 +86,9 @@ Use the router's "Before handing back" list. Report each line PASS, FAIL or NOT 
 ## 9. Role and admin-menu work
 
 1. **List users first** with login, display name and role; display names can match.
-2. **Order of tools:** the admin theme's or plugin's own per-role setting, then the builder's own capability for its screens, a snippet last. Pair every hidden menu with a capability trim, because hiding does not block the URL.
+2. **Order of tools:** the admin theme's or plugin's own per-role setting (for example [PublishPress Capabilities](https://wordpress.org/plugins/capability-manager-enhanced/): Admin Features hides admin area and toolbar items, Admin Menus restricts menu screens by role), then the builder's own capability for its screens, a snippet last. Pair every hidden menu with a capability trim, because hiding does not block the URL.
 3. **Back up** the role capabilities to a non-autoloaded option before changing them.
 4. **WooCommerce staff roles.** wp-admin access needs one of `edit_posts`, `manage_woocommerce` or `view_admin_dashboard`, so never remove `edit_posts` unless `view_admin_dashboard` is added (or the role keeps `manage_woocommerce`). Analytics pages default to `view_woocommerce_reports`. Product categories and tags use `manage_product_terms` and `edit_product_terms`. Keep `read_shop_coupon` so orders show coupons (unverified: the core order-items view does not check it).
 5. **Verify** with `user_can()` on a real user of the role.
-6. **Deny-list admin themes** (show everything not listed): after each plugin install, check for new menus shown to restricted roles.
-7. **Simulated menus.** A role menu built in `execute-php` is unreliable: use the theme's "View as role" or a logged-in check, and label any simulated list "unverified".
+6. **Deny-list admin themes** (show everything not listed): after each plugin install, check for new menus shown to restricted roles. A theme that only hides listed items shows the menus of plugins installed later.
+7. **Simulated menus.** A role menu built in `execute-php` is unreliable: use the theme's "View as role" or a logged-in check (a list simulated through PHP misses plugin menus), and label any simulated list "unverified".

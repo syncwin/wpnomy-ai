@@ -1,6 +1,6 @@
 # Black Box Policy
 
-The operator's workflow standard for every page-builder build. Mandatory for Elementor V4 and Bricks; Elementor V3 is maintain-only under it. Each build skill carries a short gate and its own allowed-element list; this file is the full statement. Where styles and code live is `styling-and-code.md`.
+The operator's workflow standard for every page-builder build. Mandatory for Elementor V4 and Bricks; Elementor V3 is maintain-only under it. Each how-to file carries a short gate and its own allowed-element list; this file is the full statement. Where styles and code live is `styling-and-code.md`.
 
 ## Contents
 
@@ -13,7 +13,7 @@ Decided by the operator on 6 Oct 2026 where the policy and the plugin met:
 | Point | Resolution |
 |---|---|
 | Accordions and FAQs | The builder's **nested accordion** is the default (Bricks Accordion Nestable, the V4 atomic accordion when Elementor ships one), styled by classes only and marked builder-bound. `<details><summary>` is the alternative when a page needs zero builder JS. One FAQPage source per page: the accordion's FAQ schema switch stays off wherever the data plugin or the SEO plugin emits FAQPage. This overrides the "Accordion widget" row in section 5 |
-| Elementor V3 | Maintain-only. No new V3 pages or parts. Existing V3 pages are edited in place under the V3 skill, and no banned widget in section 2 is added to them |
+| Elementor V3 | Maintain-only. No new V3 pages or parts. Existing V3 pages are edited in place under the V3 how-to file, and no banned widget in section 2 is added to them |
 | HTML / Code element | Primitives first. `details`, `summary`, `dialog`, `ul`, `figure` and the like are built from Div or Block elements with a custom tag. The Code or HTML element is used only when no primitive can output the markup, with code execution enabled by the operator, and logged as builder-bound |
 | Element styling (2.6) | Design (type, colour, spacing scale, borders, radius, shadows, states) never lives on an element. Placement one-offs (grid position, order, self-alignment, an instance's own background image, a scoped token override) may, through the element's native fields first and short element custom CSS second. Full ladder and promotion rules: `styling-and-code.md` |
 | V3 widget on a V4 page | Last resort for a coverage gap that native HTML cannot fill, with the operator's yes, logged builder-bound with a revisit trigger. Never a widget banned in section 2 |

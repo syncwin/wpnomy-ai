@@ -72,7 +72,7 @@ Atom mapping signed off ☐
 
 ## ACF fields in play
 
-Field names and types only. Field design belongs to `wpnomy-acf`.
+Field names and types only. Field design belongs to `wpnomy-data/references/acf.md`.
 
 | Field | Type | Where it renders | Binding route | Fallback |
 |---|---|---|---|---|
