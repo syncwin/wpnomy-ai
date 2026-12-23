@@ -72,7 +72,7 @@ Atom mapping signed off ☐
 
 ## ACF fields in play
 
-Field names and types only. Field design belongs to `wpnomy-acf`.
+Field names and types only. Field design belongs to `wpnomy-data/references/acf.md`.
 
 | Field | Type | Where it renders | Binding route | Fallback |
 |---|---|---|---|---|
@@ -129,7 +129,7 @@ Reported, not fixed.
 
 ## Verification
 
-Mirrors the router's handover checklist.
+Mirrors the hand-over checklist in `${CLAUDE_PLUGIN_ROOT}/skills/wpnomy-check/SKILL.md`.
 
 | Check | Result |
 |---|---|

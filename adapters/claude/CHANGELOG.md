@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.0: Workflow skills (2026-12-24)
+
+**Changed**
+- Nine skills became six: `wpnomy`, `wpnomy-plan`, `wpnomy-build`, `wpnomy-data`, `wpnomy-configure`, `wpnomy-check`. Each builder and plugin is now a how-to file; old names still route.
+- JSON-LD and schema requests on Bricks or Elementor sites go to `wpnomy-configure`. Breakdance itself no longer routes to Oxygen.
+- House rules section 9 names PublishPress Capabilities and adds menu-check warnings.
+
+**Added**
+- Page edits go through Novamira when connected; no paid spend, scheduled task or automation without a yes.
+- A safe path for plugins without a how-to file.
+- ThinkRank known issue: FAQ schema can print a raw shortcode.
+
 ## 0.4.2: Atomic design
 
 **Changed**

@@ -1,6 +1,6 @@
 # Styling and code placement
 
-The one ladder for where a style or a piece of code lives, on Elementor V4 and Bricks. The black box policy decides **what** gets built; this file decides **where its styling and code go**. Each build skill keeps only a short map of these steps to its own controls. Elementor V3 edits keep the V3 doctrine (globals, no classes) and use step 7 for anything large.
+The one ladder for where a style or a piece of code lives, on Elementor V4 and Bricks. The black box policy decides **what** gets built; this file decides **where its styling and code go**. Each how-to file keeps only a short map of these steps to its own controls. Elementor V3 edits keep the V3 doctrine (globals, no classes) and use step 7 for anything large.
 
 ## Contents
 
