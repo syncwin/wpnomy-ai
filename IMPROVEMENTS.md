@@ -11,6 +11,7 @@ Format: date · idea · source
 ## Accepted
 
 ## Done
+- 2026-12-26: building blocks, three groups per block, one order of work (bugs, half-built, new) - done in 0.6.0 - owner
 - 2026-12-23 · Atomic design rule for UI building and reuse · owner · done 0.4.2
 - 2026-12-23 · Ask about mockup options before UI work · owner · done 0.4.1
 - 2026-12-22 · Field rules: verification before "works", live editor safety, FluentSnippets saving, role and admin-menu work, safe diagnosis, Bricks id repair, ThinkRank llms.txt · maintainer · done 2026-12-22 (0.4.0)

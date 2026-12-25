@@ -39,6 +39,19 @@ Ask in one message and wait. Skip anything already answered.
 
 ## Step 3. Plan, then build
 
+**Whole site or several templates:** first ask until you know exactly what the user wants to build, then split the work into building blocks in build order and show them in the plan. A plan without the table is not ready for agreement.
+
+| Block | Holds | Depends on | The user can do when finished |
+|---|---|---|---|
+| 1. Foundation | design system, global classes and variables, data model | none | |
+| 2. Most crucial | header, footer, main pages or templates | 1 | |
+| 3. Next most crucial | | | |
+| Last. Less crucial | | | |
+
+Inside each block: bugfixes, small items, major items. The next block starts when the current one is built, checked (`wpnomy-check`) and reviewed; the user's own checks may follow. One page, part or fix is one block, with no table.
+
+**Order of work, always:** known bugs in anything already built, then half-built items, then new items of the current block. A new item starts only when every bug and half-built item is done, or waits on the user or something out of reach (name it), or another agreed lane is already working on it. Never leave an item half-built; if it happens, write `[half-built: <exactly what is left>; waits on <who or what>]` in the scratchpad and in the project's backlog, if it has one, and read both before new work.
+
 Write the section-by-section plan into the scratchpad and get agreement before generating JSON or writing to a site. Each section: layout, elements, content source, anything dynamic.
 
 ## Choosing the builder and field plugin
