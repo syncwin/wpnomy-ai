@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0: Building blocks (2026-12-26)
+
+**Added**
+- `wpnomy-plan`: a whole site or several templates are split into building blocks in build order, each with bugfixes, small items and major items. One page, part or fix is one block.
+- One order of work: known bugs, half-built items, new items.
+
 ## 0.5.0: Workflow skills (2026-12-24)
 
 **Changed**

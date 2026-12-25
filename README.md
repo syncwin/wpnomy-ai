@@ -1,6 +1,6 @@
 # WPnomy
 
-**Author:** @wasimness · **Company:** SyncWin · **Version:** 0.5.0 · **License:** MIT · **Home:** https://wpnomy.com/
+**Author:** @wasimness · **Company:** SyncWin · **Version:** 0.6.0 · **License:** MIT · **Home:** https://wpnomy.com/
 
 **Download:** [wpnomy.plugin](https://github.com/syncwin/wpnomy-ai/releases/latest/download/wpnomy.plugin) (always the latest release)
 
